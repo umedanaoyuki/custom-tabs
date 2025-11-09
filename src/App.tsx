@@ -1,9 +1,10 @@
 import "./App.css";
+import TabTest from "./components/tab-test";
 
 function App() {
   return (
     <>
-      <p>Hello World</p>
+      <TabTest />
     </>
   );
 }
